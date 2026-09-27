@@ -1,100 +1,448 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Scientific Calculator</title>
-  <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Scientific Calculator — ATP Game Studio
+    </title>
+
+    <meta
+        name="description"
+        content="A free browser-based scientific calculator by ATP Game Studio with trigonometric functions, logarithms, powers, factorials, permutations, combinations, memory functions and more."
+    >
+
+    <meta
+        name="author"
+        content="ATP Game Studio"
+    >
+
+    <meta
+        name="robots"
+        content="index, follow"
+    >
+
+    <meta
+        name="theme-color"
+        content="#050713"
+    >
+
+    <link
+        rel="canonical"
+        href="https://scientific-calculator.atpgamestudio.com.ng/"
+    >
+
+    <link
+        rel="icon"
+        href="favicon.png"
+        type="image/png"
+    >
+
+    <!-- Open Graph -->
+
+    <meta
+        property="og:type"
+        content="website"
+    >
+
+    <meta
+        property="og:title"
+        content="Scientific Calculator — ATP Game Studio"
+    >
+
+    <meta
+        property="og:description"
+        content="A free browser-based scientific calculator with advanced mathematical functions."
+    >
+
+    <meta
+        property="og:url"
+        content="https://scientific-calculator.atpgamestudio.com.ng/"
+    >
+
+    <meta
+        property="og:site_name"
+        content="ATP Game Studio"
+    >
+
+    <!-- Twitter / X -->
+
+    <meta
+        name="twitter:card"
+        content="summary"
+    >
+
+    <meta
+        name="twitter:title"
+        content="Scientific Calculator — ATP Game Studio"
+    >
+
+    <meta
+        name="twitter:description"
+        content="A free browser-based scientific calculator with advanced mathematical functions."
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <!-- Scientific Calculator Structured Data -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "@id": "https://scientific-calculator.atpgamestudio.com.ng/#application",
+        "name": "Scientific Calculator",
+        "url": "https://scientific-calculator.atpgamestudio.com.ng/",
+        "description": "A free browser-based scientific calculator with trigonometric functions, logarithms, powers, factorials, permutations, combinations, memory functions and other mathematical operations.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires a modern web browser with JavaScript enabled.",
+        "isAccessibleForFree": true,
+        "inLanguage": "en",
+        "creator": {
+            "@type": "Organization",
+            "@id": "https://atpgamestudio.com.ng/#organization"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "@id": "https://atpgamestudio.com.ng/#organization"
+        },
+        "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://atpgamestudio.com.ng/#website",
+            "url": "https://atpgamestudio.com.ng/",
+            "name": "ATP Game Studio"
+        }
+    }
+    </script>
+
+    <!-- ATP Game Studio Organization -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://atpgamestudio.com.ng/#organization",
+        "name": "ATP Game Studio",
+        "url": "https://atpgamestudio.com.ng/"
+    }
+    </script>
+
+    <!-- ATP Game Studio Website -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://atpgamestudio.com.ng/#website",
+        "name": "ATP Game Studio",
+        "url": "https://atpgamestudio.com.ng/",
+        "publisher": {
+            "@type": "Organization",
+            "@id": "https://atpgamestudio.com.ng/#organization"
+        }
+    }
+    </script>
+
 </head>
+
+
 <body>
-  <div class="calculator">
-    
-    <!-- Dual Displays -->
-    <div id="display-container">
-      <input type="text" id="history" disabled>
-      <input type="text" id="display" disabled>
+
+    <div class="calculator">
+
+
+        <!-- Dual Displays -->
+
+        <div id="display-container">
+
+            <input
+                type="text"
+                id="history"
+                disabled
+            >
+
+            <input
+                type="text"
+                id="display"
+                disabled
+            >
+
+        </div>
+
+
+
+        <!-- Row 1 -->
+
+        <div class="row">
+
+            <button id="second">
+                2ndF
+            </button>
+
+            <button id="hyp">
+                HYP
+            </button>
+
+            <button id="square">
+                x²
+            </button>
+
+            <button id="tenpow">
+                10^x
+            </button>
+
+            <button id="inv">
+                1/x
+            </button>
+
+            <button id="pow">
+                x^y
+            </button>
+
+            <button id="clear">
+                C
+            </button>
+
+        </div>
+
+
+
+        <!-- Row 2 -->
+
+        <div class="row">
+
+            <button data-value="sin(">
+                sin
+            </button>
+
+            <button data-value="cos(">
+                cos
+            </button>
+
+            <button data-value="tan(">
+                tan
+            </button>
+
+            <button data-value="log(">
+                log
+            </button>
+
+            <button data-value="ln(">
+                ln
+            </button>
+
+            <button data-value="√(">
+                √
+            </button>
+
+            <button id="del">
+                DEL
+            </button>
+
+        </div>
+
+
+
+        <!-- Row 3 -->
+
+        <div class="row">
+
+            <button data-value="π">
+                π
+            </button>
+
+            <button data-value="e">
+                e
+            </button>
+
+            <button data-value="exp(">
+                exp
+            </button>
+
+            <button id="fact">
+                x!
+            </button>
+
+            <button data-value="nPr">
+                nPr
+            </button>
+
+            <button data-value="nCr">
+                nCr
+            </button>
+
+            <button id="percent">
+                %
+            </button>
+
+        </div>
+
+
+
+        <!-- Row 4 -->
+
+        <div class="row">
+
+            <button data-value="7">
+                7
+            </button>
+
+            <button data-value="8">
+                8
+            </button>
+
+            <button data-value="9">
+                9
+            </button>
+
+            <button data-value="(">
+                (
+            </button>
+
+            <button data-value=")">
+                )
+            </button>
+
+            <button data-value="÷">
+                ÷
+            </button>
+
+            <button id="mc">
+                MC
+            </button>
+
+        </div>
+
+
+
+        <!-- Row 5 -->
+
+        <div class="row">
+
+            <button data-value="4">
+                4
+            </button>
+
+            <button data-value="5">
+                5
+            </button>
+
+            <button data-value="6">
+                6
+            </button>
+
+            <button data-value="×">
+                ×
+            </button>
+
+            <button data-value="+">
+                +
+            </button>
+
+            <button data-value="-">
+                -
+            </button>
+
+            <button id="mr">
+                MR
+            </button>
+
+        </div>
+
+
+
+        <!-- Row 6 -->
+
+        <div class="row">
+
+            <button data-value="1">
+                1
+            </button>
+
+            <button data-value="2">
+                2
+            </button>
+
+            <button data-value="3">
+                3
+            </button>
+
+            <button data-value="0">
+                0
+            </button>
+
+            <button data-value=".">
+                .
+            </button>
+
+            <button id="ans">
+                ANS
+            </button>
+
+            <button
+                id="equals"
+                class="equals"
+            >
+                =
+            </button>
+
+        </div>
+
+
+
+        <!-- Row 7 -->
+
+        <div class="row">
+
+            <button id="mplus">
+                M+
+            </button>
+
+            <button id="mminus">
+                M-
+            </button>
+
+            <button id="history-up">
+                ↑
+            </button>
+
+            <button id="history-down">
+                ↓
+            </button>
+
+            <button id="deg-rad">
+                DEG
+            </button>
+
+            <button id="rand">
+                Rand
+            </button>
+
+            <button id="abs">
+                |x|
+            </button>
+
+        </div>
+
+
     </div>
 
-    <!-- Row 1 -->
-    <div class="row">
-      <button id="second">2ndF</button>
-      <button id="hyp">HYP</button>
-      <button id="square">x²</button>
-      <button id="tenpow">10^x</button>
-      <button id="inv">1/x</button>
-      <button id="pow">x^y</button>
-      <button id="clear">C</button>
-    </div>
 
-    <!-- Row 2 -->
-    <div class="row">
-      <button data-value="sin(">sin</button>
-      <button data-value="cos(">cos</button>
-      <button data-value="tan(">tan</button>
-      <button data-value="log(">log</button>
-      <button data-value="ln(">ln</button>
-      <button data-value="√(">√</button>
-      <button id="del">DEL</button>
-    </div>
+    <script src="script.js"></script>
 
-    <!-- Row 3 -->
-    <div class="row">
-      <button data-value="π">π</button>
-      <button data-value="e">e</button>
-      <button data-value="exp(">exp</button>
-      <button id="fact">x!</button>
-      <button data-value="nPr">nPr</button>
-      <button data-value="nCr">nCr</button>
-      <button id="percent">%</button>
-    </div>
+    <script src="test.js"></script>
 
-    <!-- Row 4 -->
-    <div class="row">
-      <button data-value="7">7</button>
-      <button data-value="8">8</button>
-      <button data-value="9">9</button>
-      <button data-value="(">(</button>
-      <button data-value=")">)</button>
-      <button data-value="÷">÷</button>
-      <button id="mc">MC</button>
-    </div>
-
-    <!-- Row 5 -->
-    <div class="row">
-      <button data-value="4">4</button>
-      <button data-value="5">5</button>
-      <button data-value="6">6</button>
-      <button data-value="×">×</button>
-      <button data-value="+">+</button>
-      <button data-value="-">-</button>
-      <button id="mr">MR</button>
-    </div>
-
-    <!-- Row 6 -->
-    <div class="row">
-      <button data-value="1">1</button>
-      <button data-value="2">2</button>
-      <button data-value="3">3</button>
-      <button data-value="0">0</button>
-      <button data-value=".">.</button>
-      <button id="ans">ANS</button>
-      <button id="equals" class="equals">=</button>
-    </div>
-
-    <!-- Row 7 -->
-    <div class="row">
-      <button id="mplus">M+</button>
-      <button id="mminus">M-</button>
-      <button id="history-up">↑</button>
-      <button id="history-down">↓</button>
-      <button id="deg-rad">DEG</button>
-      <button id="rand">Rand</button>
-      <button id="abs">|x|</button>
-    </div>
-
-  </div>
-  
-  <script src="script.js" ></script>
-  <script src="test.js"></script>
 </body>
+
 </html>
